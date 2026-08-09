@@ -54,4 +54,4 @@ npm run build
 - [IMG.LY background-removal-js](https://github.com/imgly/background-removal-js) — AGPL-3.0
 - ONNX Runtime Web 及其依赖项的许可见 `public/ThirdPartyLicenses.json`
 
-Copyright © 2026 nolepo. 本程序不提供任何明示或暗示保证。
+Copyright © 2026 sakuraoxo-clio. 本程序不提供任何明示或暗示保证。

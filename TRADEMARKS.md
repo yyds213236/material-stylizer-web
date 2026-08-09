@@ -37,4 +37,4 @@ GNU AGPL v3 允许在履行其全部义务的前提下商业使用代码。需�
 
 本政策用于防止来源误认和品牌混淆，不限制 GNU AGPL v3 已授予的代码权利。
 
-Copyright © 2026 nolepo. All rights reserved in the project names, icons, mascot, and brand identifiers.
+Copyright © 2026 sakuraoxo-clio. All rights reserved in the project names, icons, mascot, and brand identifiers.

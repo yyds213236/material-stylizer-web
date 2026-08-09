@@ -1,6 +1,6 @@
 # Notices
 
-Copyright © 2026 nolepo.
+Copyright © 2026 sakuraoxo-clio.
 
 The source code in this repository is distributed under the GNU Affero General Public License v3.0,
 except for third-party components under their respective licenses.

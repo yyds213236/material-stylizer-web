@@ -4,14 +4,14 @@
   "description": "隐私优先的在线素材统一化与浏览器本地抠图工具",
   "private": true,
   "license": "AGPL-3.0-only",
-  "author": "nolepo",
+  "author": "sakuraoxo-clio",
   "homepage": "https://sucai-style-maker.zimu0115.chatgpt.site",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nolepo/material-stylizer.git"
+    "url": "https://github.com/sakuraoxo-clio/material-stylizer.git"
   },
   "bugs": {
-    "url": "https://github.com/nolepo/material-stylizer/issues"
+    "url": "https://github.com/sakuraoxo-clio/material-stylizer/issues"
   },
   "engines": {
     "node": ">=22.13.0"
