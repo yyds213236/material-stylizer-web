@@ -31,11 +31,16 @@ const worker = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
 
-    // Vinext's app router redirects .html URLs before static asset delivery.
-    // Bundle these two standalone documents into the worker so they behave the
-    // same in local production and on the hosted site.
-    if (url.pathname === "/editor.html" || url.pathname === "/legal.html") {
-      const body = url.pathname === "/editor.html" ? editorHtml : legalHtml;
+    // The hosted asset layer redirects .html URLs before worker delivery.
+    // Bundle both standalone documents and expose extensionless routes so the
+    // behavior stays identical in local production and on the hosted site.
+    if (
+      url.pathname === "/editor" ||
+      url.pathname === "/editor.html" ||
+      url.pathname === "/legal" ||
+      url.pathname === "/legal.html"
+    ) {
+      const body = url.pathname.startsWith("/editor") ? editorHtml : legalHtml;
       return new Response(body, {
         headers: {
           "Content-Type": "text/html; charset=utf-8",

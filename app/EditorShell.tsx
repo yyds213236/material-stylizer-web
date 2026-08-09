@@ -44,7 +44,7 @@ export function EditorShell() {
       {ready ? (
         <iframe
           className="editor-frame"
-          src="/editor.html"
+          src="/editor"
           title="素材统一化在线编辑器"
           allow="webgpu"
         />
@@ -53,7 +53,7 @@ export function EditorShell() {
       )}
       <a
         className="source-link"
-        href="/legal.html"
+        href="/legal"
         target="_blank"
         rel="noreferrer"
       >
