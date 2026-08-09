@@ -1,6 +1,8 @@
 /** Cloudflare Worker entry point for the vinext-starter template. */
 import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } from "vinext/server/image-optimization";
 import handler from "vinext/server/app-router-entry";
+import editorHtml from "../public/editor.html?raw";
+import legalHtml from "../public/legal.html?raw";
 
 interface Env {
   ASSETS: Fetcher;
@@ -28,6 +30,20 @@ interface ExecutionContext {
 const worker = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
+
+    // Vinext's app router redirects .html URLs before static asset delivery.
+    // Bundle these two standalone documents into the worker so they behave the
+    // same in local production and on the hosted site.
+    if (url.pathname === "/editor.html" || url.pathname === "/legal.html") {
+      const body = url.pathname === "/editor.html" ? editorHtml : legalHtml;
+      return new Response(body, {
+        headers: {
+          "Content-Type": "text/html; charset=utf-8",
+          "X-Content-Type-Options": "nosniff",
+          "Cache-Control": "public, max-age=300",
+        },
+      });
+    }
 
     if (url.pathname === "/_vinext/image") {
       const allowedWidths = [...DEFAULT_DEVICE_SIZES, ...DEFAULT_IMAGE_SIZES];
