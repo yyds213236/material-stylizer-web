@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 
 type ProgressCallback = (percent: number) => void;
 
@@ -13,8 +13,6 @@ declare global {
 }
 
 export function EditorShell() {
-  const [ready, setReady] = useState(false);
-
   useEffect(() => {
     window.materialStylizerServices = {
       async cutout(image, onProgress) {
@@ -33,7 +31,6 @@ export function EditorShell() {
         });
       },
     };
-    setReady(true);
     return () => {
       delete window.materialStylizerServices;
     };
@@ -41,16 +38,12 @@ export function EditorShell() {
 
   return (
     <main className="site-shell">
-      {ready ? (
-        <iframe
-          className="editor-frame"
-          src="/editor"
-          title="素材统一化在线编辑器"
-          allow="webgpu"
-        />
-      ) : (
-        <div className="site-loading">正在打开素材统一化…</div>
-      )}
+      <iframe
+        className="editor-frame"
+        src="/editor"
+        title="素材统一化在线编辑器"
+        allow="webgpu"
+      />
       <a
         className="source-link"
         href="/legal"

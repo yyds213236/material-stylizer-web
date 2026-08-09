@@ -8,10 +8,10 @@
   "homepage": "https://sucai-style-maker.zimu0115.chatgpt.site",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sakuraoxo-clio/material-stylizer.git"
+    "url": "https://github.com/sakuraoxo-clio/material-stylizer-web.git"
   },
   "bugs": {
-    "url": "https://github.com/sakuraoxo-clio/material-stylizer/issues"
+    "url": "https://github.com/sakuraoxo-clio/material-stylizer-web/issues"
   },
   "engines": {
     "node": ">=22.13.0"

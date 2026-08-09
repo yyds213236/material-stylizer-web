@@ -47,11 +47,12 @@ npm run build
 
 「素材统一化」、「Material Stylizer」、企鹅头像、官方图标与其他品牌识别元素不包含在 AGPL 代码授权中。
 未经书面授权，不得用它们对修改版、分发版或商业服务进行命名、宣传，也不得暗示获得官方认可。
-详见 [品牌与商标政策](TRADEMARKS.md)。
+详见 [品牌与商标政策](TRADEMARKS.md) 与 [素材使用说明](ASSETS.md)。
 
 ## 第三方组件
 
 - [IMG.LY background-removal-js](https://github.com/imgly/background-removal-js) — AGPL-3.0
 - ONNX Runtime Web 及其依赖项的许可见 `public/ThirdPartyLicenses.json`
+- `public/textures/crease*.png` 是单独授权的第三方视觉素材，不属于 AGPL 代码许可；分发修改版时请自行替换或取得授权
 
 Copyright © 2026 sakuraoxo-clio. 本程序不提供任何明示或暗示保证。
