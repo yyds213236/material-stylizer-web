@@ -1,7 +1,26 @@
-# 素材统一化 · 在线版
+<p align="center">
+  <img src="public/avatar.png" width="120" alt="素材统一化企鹅头像" />
+</p>
 
-一个免费、隐私优先的浏览器图片处理工具。图片的风格效果、高清放大和抠图都在访问者的
-浏览器中执行，图片不会上传到站点服务器。
+# 素材统一化 · Material Stylizer
+
+一个免费、隐私优先的浏览器图片编辑器。风格效果、高清放大和抠图均在访问者的设备上执行，
+图片不会上传到本项目服务器。
+
+**在线使用：[https://sucai-style-maker.zimu0115.chatgpt.site](https://sucai-style-maker.zimu0115.chatgpt.site)**
+
+## 功能
+
+- 原色、半调、黑白、网格、波点和渐变风格
+- 浏览器本地高清 2× / 4×
+- 浏览器本地抠图，默认输出透明 PNG
+- 新建画布、图片缩放、拖拽定位和双指缩放
+- 批量导入、批量抠图与 PNG 导出
+
+## 隐私与抠图
+
+抠图使用 `@imgly/background-removal` 在浏览器内运行。首次使用时需下载并缓存约 40MB 的量化模型，
+之后可直接复用缓存。只下载程序和模型，用户导入的图片不会上传。
 
 ## 本地开发
 
@@ -10,11 +29,29 @@ npm install
 npm run dev
 ```
 
-首次使用抠图时，浏览器会下载并缓存约 40MB 的量化模型。
+生产构建：
 
-## 许可
+```bash
+npm run build
+```
 
-本站使用 `@imgly/background-removal`，整体源码按 GNU Affero General Public
-License v3 提供。详见 `LICENSE`。
+## 开源许可
 
-本程序不提供任何明示或暗示保证。
+本项目代码按 [GNU Affero General Public License v3](LICENSE) 发布。你可以修改、再分发和商业使用代码，
+但必须履行 AGPL v3 的完整义务，包括在网络上运行修改版时向用户提供对应源码。
+
+如果你需要将本项目用于闭源或不遵守 AGPL 的商业产品，请通过 GitHub 联系仓库所有者洽谈单独授权。
+单独授权仅能覆盖本项目原创部分；你仍需自行处理 `@imgly/background-removal` 等第三方组件的商业授权。
+
+## 品牌不随代码授权
+
+「素材统一化」、「Material Stylizer」、企鹅头像、官方图标与其他品牌识别元素不包含在 AGPL 代码授权中。
+未经书面授权，不得用它们对修改版、分发版或商业服务进行命名、宣传，也不得暗示获得官方认可。
+详见 [品牌与商标政策](TRADEMARKS.md)。
+
+## 第三方组件
+
+- [IMG.LY background-removal-js](https://github.com/imgly/background-removal-js) — AGPL-3.0
+- ONNX Runtime Web 及其依赖项的许可见 `public/ThirdPartyLicenses.json`
+
+Copyright © 2026 nolepo. 本程序不提供任何明示或暗示保证。
